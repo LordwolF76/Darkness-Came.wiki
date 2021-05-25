@@ -1,8 +1,8 @@
 Welcome to the Darkness-Came wiki!
 
-This is very much a 
+This is very much a **WIP**
+***
 
-**WIP**
 
 This is going to be a large project, as it is a complete rework of the experience system in Minecraft™.
 I plan to include skills, classes, and eventually races.
